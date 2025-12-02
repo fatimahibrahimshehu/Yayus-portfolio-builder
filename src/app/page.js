@@ -1,4 +1,5 @@
-import LandingPage from "@/Component/Landing";
+import LandingPage from "@/component/Landing";
+
 
 
 
