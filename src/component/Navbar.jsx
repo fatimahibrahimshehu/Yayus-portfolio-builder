@@ -57,12 +57,6 @@ export default function Navbar() {
               </Link>
             </li>
 
-            <li className="nav-item">
-              <Link href="/contact" className="nav-link fw-semibold">
-                Contact
-              </Link>
-            </li>
-
             {/* Divider */}
             <li className="nav-item d-none d-md-block">
               <span className="nav-link text-muted">|</span>
