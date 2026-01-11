@@ -1,77 +1,108 @@
+"use client";
+
 export default function AboutUs() {
   return (
     <>
-      <div className=" d-flex flex-row text-warning">
-        <h3>01.</h3>
-        <h3>About Me</h3>
+      {/* Page Header */}
+      <div className="text-center mb-5">
+        <h2 className="fw-bold text-warning">About Us</h2>
+        <p className="text-muted mt-2">
+          Building modern portfolios and professional resumes with ease
+        </p>
       </div>
-      <div className="row justify-content-center align-items-center text-light g-4 ">
-        <div className="col-lg-8 mt-4 ">
-          <p className="fs-4">
-             "At Yayus Business Empire,Our missionn is to deliver innovative
-             products and services that empower businesses and individuals
-             to succeed in today's fast-paced world".
-          </p>
-            
-          <div className="d-flex flex-row gap-4">
-            <i className="bi bi-window"></i>
-            <h5> Shoes</h5>
-          </div>
-          <div className="d-flex flex-row gap-4">
-            <i className="bi bi-window"></i>
-            <h5> Bags</h5>
-          </div>
-          <div className="d-flex flex-row gap-4">
-            <i className="bi bi-window"></i>
-            <h5> Laces</h5>
-          </div>
-          <div className="d-flex flex-row gap-4">
-            <i className="bi bi-window"></i>
-            <h5> Ankara </h5>
-          </div>
-          <div className="d-flex flex-row gap-4">
-            <i className="bi bi-window"></i>
-            <h5> Cakes</h5>
-          </div>
-          <div className="d-flex flex-row gap-4">
-            <i className="bi bi-window"></i>
-            <h5> Jewelries</h5>
-          </div>
-          <div className="d-flex flex-row gap-4">
-            <i className="bi bi-window"></i>
-            <h5> Soya Oil</h5>
-          </div>
-          
-          <div className="d-flex flex-row gap-4">
-            <i className="bi bi-window"></i>
-            <h5> Hair care products</h5>
-          </div>
-        </div>
-        <div className="col-lg-4">
-          <img src="/yayus.png" className="img-fluid rounded"/>
-        </div>
-         <div className="col-lg-8 mt-4 ">
-          <p className="fs-4">
-             "At Yayus Business Empire,Our missionn is to deliver innovative
-             products and services that empower businesses and individuals
-             to succeed in today's fast-paced world".
-          </p>
-          <p className="fs-4">
-             "At Yayus Business Empire,Our missionn is to deliver innovative
-             products and services that empower businesses and individuals
-             to succeed in today's fast-paced world".
-          </p>
-            
-          
-          
-         
-        </div>
-        <div className="col-lg-4">
-          <img src="/1.jpg" className="img-fluid rounded"/>
-        </div>
-      </div>
-      </>
-    );
-}
-  
 
+      <div className="row justify-content-center align-items-center g-5">
+        {/* About Content */}
+        <div className="col-lg-7">
+          <p className="fs-5 text-light">
+            <strong>Yayus Portfolio Builder</strong> is a modern digital platform
+            designed to help individuals showcase their skills, experience,
+            and creativity through professional portfolios and resumes.
+            We focus on simplicity, quality, and impact — enabling users to
+            present themselves confidently in today’s competitive world.
+          </p>
+
+          <p className="fs-5 text-light">
+            Our platform empowers students, professionals, freelancers,
+            and creatives to build structured profiles, manage projects,
+            highlight skills, and generate polished resumes without
+            technical complexity.
+          </p>
+
+          {/* Core Values */}
+          <div className="mt-4">
+            <h5 className="text-warning mb-3">What We Stand For</h5>
+
+            <div className="d-flex align-items-start gap-3 mb-3">
+              <i className="bi bi-lightning-charge fs-4 text-warning"></i>
+              <div>
+                <h6 className="mb-1 text-light">Simplicity</h6>
+                <p className="text-muted mb-0">
+                  Easy-to-use tools that eliminate unnecessary complexity.
+                </p>
+              </div>
+            </div>
+
+            <div className="d-flex align-items-start gap-3 mb-3">
+              <i className="bi bi-award fs-4 text-warning"></i>
+              <div>
+                <h6 className="mb-1 text-light">Professional Quality</h6>
+                <p className="text-muted mb-0">
+                  Clean, modern designs suitable for recruiters and clients.
+                </p>
+              </div>
+            </div>
+
+            <div className="d-flex align-items-start gap-3 mb-3">
+              <i className="bi bi-people fs-4 text-warning"></i>
+              <div>
+                <h6 className="mb-1 text-light">User-Focused</h6>
+                <p className="text-muted mb-0">
+                  Built around real user needs, growth, and career goals.
+                </p>
+              </div>
+            </div>
+
+            <div className="d-flex align-items-start gap-3 mb-3">
+              <i className="bi bi-graph-up-arrow fs-4 text-warning"></i>
+              <div>
+                <h6 className="mb-1 text-light">Growth & Impact</h6>
+                <p className="text-muted mb-0">
+                  Helping users grow their visibility and opportunities.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Image */}
+        <div className="col-lg-5 text-center">
+          <img
+            src="/yayus.png"
+            alt="Yayus Portfolio Builder"
+            className="img-fluid rounded shadow"
+          />
+        </div>
+
+        {/* Vision Section */}
+        <div className="col-lg-10 mt-4">
+          <div className="card bg-dark border-0 shadow-sm">
+            <div className="card-body p-4">
+              <h5 className="text-warning mb-3">Our Vision</h5>
+              <p className="fs-5 text-light mb-2">
+                We envision a world where everyone has access to professional
+                tools that help them present their best self online —
+                regardless of background or technical skill.
+              </p>
+              <p className="fs-5 text-light mb-0">
+                Yayus Portfolio Builder is committed to continuous improvement,
+                innovation, and creating solutions that bridge the gap between
+                talent and opportunity.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </>
+  );
+}

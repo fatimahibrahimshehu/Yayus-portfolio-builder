@@ -1,9 +1,14 @@
-import Services from "@/component/Services";
+import Services from "@/component/Service";
+
 
 export default function ServicePage() {
   return (
     <>
-      <Services />
+      <section className=" section ">
+        <div className="container">
+          <Services />
+        </div>
+      </section>
     </>
   );
 }
