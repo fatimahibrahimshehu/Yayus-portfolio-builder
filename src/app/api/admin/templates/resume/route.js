@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { connectDB } from "@/lib/db";
+import ResumeTemplate from "@/models/ResumeTemplate";
 
 export async function GET() {
   try {
