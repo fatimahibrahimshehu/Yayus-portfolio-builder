@@ -1,14 +1,15 @@
+import Navbar from "@/component/Navbar";
 import Services from "@/component/Service";
 
 
 export default function ServicePage() {
   return (
     <>
-      <section className=" section ">
+        <Navbar/>
         <div className="container">
           <Services />
         </div>
-      </section>
+
     </>
   );
 }

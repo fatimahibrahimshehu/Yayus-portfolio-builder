@@ -1,13 +1,13 @@
 import AboutUs from "@/component/AboutUs";
+import Navbar from "@/component/Navbar";
 
 export default function AboutUsPage() {
   return (
     <>
-      <section className=" section ">
+        <Navbar/>
         <div className="container">
           <AboutUs />
         </div>
-      </section>
     </>
   );
 }
